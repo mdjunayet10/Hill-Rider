@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a problem with the web game, Android build, or Godot sample.
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did it happen?
+      options:
+        - Web game
+        - Android app
+        - Godot driving sample
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device and version
+      description: Include your browser, Android app version, or Godot version.
+      placeholder: Pixel 7, Android 15, Hill Rider 0.6.59
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the map, vehicle, or menu if it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe what you saw and what you expected. You can attach a screenshot with personal information removed.
+    validations:
+      required: true
