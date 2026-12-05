@@ -45,6 +45,20 @@ Climb steep grades, carry speed through dips, and manage your fuel between picku
 | **Android** | The Godot Android export is distributed as a **signed APK**. A native **Java** plugin connects to the **Google Mobile Ads SDK** for rewarded ads. The web build has a **Google H5 Games Ads** integration. |
 | **Accounts and saves** | **Firebase Authentication** supports Google sign-in and email/password accounts. **Cloud Firestore** syncs signed-in progress, and guest progress saves locally. |
 
+## Languages and their roles
+
+| Language | What it does in Hill Rider |
+| --- | --- |
+| **GDScript** | Runs the current Godot game, including driving, terrain generation, menus, progression, and the public driving sample. |
+| **Godot Shading Language** | Renders terrain, roads, water, foliage, and vehicle paint. |
+| **JavaScript** | Handles the browser launcher, sign-in, and audio. It also powers backend workers and browser tests. |
+| **HTML and CSS** | Structure and style the browser shell, loading screen, and account recovery pages. |
+| **Java** | Connects the current Android game to Google sign-in and rewarded ads. |
+| **Python** | Exports builds, prepares 3D assets, and runs automated checks. |
+| **SQL and Firestore Rules** | Define backend tables, migrations, and access rules for cloud saves. |
+| **Dart, Kotlin, and Swift** | Dart powers the earlier Flutter edition. Kotlin and Swift cover its native Android and iOS code, with Gradle build scripts in Kotlin DSL. |
+| **Shell and Windows Batch** | Launch local tools and run the Gradle wrapper. |
+
 ## Standalone Godot sample
 
 The [sample project](sample/) is a compact driving demo with a 270 m trail. Open [sample/project.godot](sample/project.godot) in Godot 4.6 and press **F5**. The [sample guide](docs/sample-guide.md) explains the controls, terrain, and movement code.
